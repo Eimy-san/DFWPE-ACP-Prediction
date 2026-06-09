@@ -1,0 +1,27 @@
+# Dataset configuration
+
+acp740:
+  path: data/acp740/acp740.csv
+  pos_label: 1
+  neg_label: 0
+
+acp240:
+  path: data/acp240/acp240.csv
+  pos_label: 1
+  neg_label: 0
+
+pretrain_amp:
+  path: data/amp_pretrain/amp_pretrain.csv
+
+negative_sampling:
+  uniprot_fasta: data/uniprot_sprot.fasta
+  n_samples: 1500
+  min_len: 5
+  max_len: 50
+  seed: 42
+  cdhit_threshold: 0.9
+
+splits:
+  acp740_5fold: data/splits/acp740_5fold.csv
+
+class_imbalance_ratio: 3.8

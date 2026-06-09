@@ -1,0 +1,36 @@
+# DFWPE default hyperparameters
+# Matches the configuration reported in the manuscript (Section 5.4, Table 2).
+
+model:
+  vocab_size: 25
+  d_model: 512
+  n_heads: 8
+  n_layers: 6
+  ff_dim: 2048
+  max_len: 512
+  fourier_K: 256
+  wavelet_kernel_sizes: [3, 5, 7, 9, 11, 15, 19, 25]
+  sparsity_lambda: 0.001
+  dropout: 0.5
+  n_classes: 1
+
+pretrain:
+  epochs: 50
+  batch_size: 32
+  lr: 0.0005
+  weight_decay: 0.01
+  pos_weight: 3.8
+  grad_clip: 1.0
+
+finetune:
+  n_folds: 5
+  epochs: 30
+  batch_size: 16
+  lr: 0.0001
+  weight_decay: 0.01
+  pos_weight: 3.8
+  patience: 10
+  grad_clip: 1.0
+
+seed: 42
+device: cuda
