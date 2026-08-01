@@ -1,10 +1,10 @@
-# DFWPE: Dynamic Fourier-Wavelet Positional Encoding for Anticancer Peptide Prediction
+# DFWPE Software for Anticancer Peptide Prediction
 
-Official implementation of the paper:
+Official implementation accompanying the iScience article:
 
-> **DFWPE: Dynamic Fourier-Wavelet Positional Encoding for Anticancer Peptide Prediction via Transfer Learning from General Antimicrobial Peptides**
+> **Dynamic Fourier Wavelet Positional Encoding for Anticancer Peptide Prediction via Transfer Learning**
 >
-> iScience (under review)
+> iScience, accepted in principle
 
 ---
 
