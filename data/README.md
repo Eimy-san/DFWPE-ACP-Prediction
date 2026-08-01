@@ -1,21 +1,22 @@
-# DFWPE Datasets
+# DFWPE Dataset Documentation
 
 ## Overview
 
-This directory contains the datasets used in:
+This directory documents the datasets used in:
 
-> **Spectral-Spatial Transformer Architectures for Peptide Recognition: Integrating Signal Processing Theory with Deep Transfer Learning**
-> iScience (under review)
+> **Dynamic Fourier Wavelet Positional Encoding for Anticancer Peptide Prediction via Transfer Learning**
+>
+> iScience, accepted in principle
 
-## Download
+## Access
 
-All datasets are available on Zenodo at **[https://doi.org/10.5281/zenodo.20581725](https://doi.org/10.5281/zenodo.20581725)**.
+The ACP740 and ACP240 benchmark datasets are available from their original cited sources.
 
-The datasets are currently under **Restricted** access and will become publicly available upon manuscript acceptance. Prior to acceptance, access can be requested through the Zenodo platform or by contacting the lead contact (Jingze Li, l14677768612021@163.com).
+The curated pre-training corpus, processed negative samples, and predefined five-fold cross-validation splits generated in this study are available from the Lead Contact, Jingze Li, upon reasonable request after publication.
 
-To use the datasets with this repository, download the data files from Zenodo and place them under the `data/` directory following the structure below:
+After obtaining access, place the data files under the `data/` directory using the following structure:
 
-```
+```text
 data/
 ├── acp740/
 │   └── acp740.csv
