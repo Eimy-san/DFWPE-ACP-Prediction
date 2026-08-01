@@ -1,0 +1,38 @@
+{
+  "title": "DFWPE Software for Anticancer Peptide Prediction",
+  "description": "Source code, model implementation, configuration files, training and evaluation scripts, inference scripts, and visualization utilities accompanying the iScience article Dynamic Fourier Wavelet Positional Encoding for Anticancer Peptide Prediction via Transfer Learning.",
+  "creators": [
+    {
+      "name": "You, Guoping",
+      "affiliation": "School of Information Engineering, Jiangxi Science and Technology Normal University"
+    },
+    {
+      "name": "Li, Zihao",
+      "affiliation": "School of Information Engineering, Jiangxi Science and Technology Normal University"
+    },
+    {
+      "name": "Hu, Yudan",
+      "affiliation": "School of Information Engineering, Jiangxi Science and Technology Normal University"
+    },
+    {
+      "name": "Li, Jingze",
+      "affiliation": "College of Information Engineering, Sichuan Agricultural University"
+    }
+  ],
+  "keywords": [
+    "anticancer peptide",
+    "peptide prediction",
+    "deep learning",
+    "Transformer",
+    "positional encoding",
+    "Fourier encoding",
+    "wavelet encoding",
+    "transfer learning",
+    "bioinformatics"
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng"
+}
