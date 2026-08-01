@@ -20,12 +20,12 @@ DFWPE replaces the static sinusoidal positional encoding in a Transformer encode
 
 The model is pretrained on 5,785 antimicrobial peptides with weighted BCE (1:3.8 ratio), then fine-tuned on ACP740 with 5-fold cross-validation.
 
-**Key results (ACP740):**
+**Key results on ACP740 using 5-fold cross-validation:**
 
-| Model | Acc | MCC | AUC | Prec | Rec | F1 |
-|-------|-----|-----|-----|------|-----|----|
-| DFWPE | 0.862±0.015 | 0.724±0.031 | 0.921±0.012 | 0.853±0.022 | 0.842±0.025 | 0.847±0.018 |
-| Transformer-Base | 0.821±0.019 | 0.643±0.038 | 0.883±0.016 | 0.812±0.027 | 0.798±0.032 | 0.805±0.024 |
+| Model | Acc | MCC | AUC | Prec | Rec |
+|-------|-----|-----|-----|------|-----|
+| DFWPE | 0.854 ± 0.011 | 0.708 ± 0.020 | 0.921 ± 0.010 | 0.864 ± 0.012 | 0.842 ± 0.013 |
+| Transformer-Base | 0.828 ± 0.014 | 0.661 ± 0.030 | 0.899 ± 0.020 | 0.835 ± 0.015 | 0.815 ± 0.017 |
 
 ---
 
@@ -180,18 +180,27 @@ DFWPE-ACP-Prediction/
 
 ## Data Availability
 
-The datasets used in this study (ACP740, ACP240, AMP pretraining set, negative samples, and 5-fold CV splits) are deposited on Zenodo at [https://doi.org/10.5281/zenodo.20581725](https://doi.org/10.5281/zenodo.20581725) under a **Restricted** access policy. The datasets will become publicly available upon manuscript acceptance. Prior to acceptance, access can be requested through the Zenodo platform or by contacting the lead contact. To run the code with the datasets, download the data files from Zenodo and place them under the `data/` directory following the structure described below.
+The ACP740 and ACP240 benchmark datasets are available from their original cited sources.
+
+The curated pre-training corpus, processed negative samples, and predefined five-fold cross-validation splits generated in this study are available from the Lead Contact, Jingze Li, upon reasonable request after publication.
+
+These datasets are not distributed through this public code repository. After obtaining access, users should place the files under the `data/` directory following the structure documented in `data/README.md`.
 
 ---
 
 ## Citation
 
+The archived software release should be cited using the Zenodo citation displayed on the corresponding release record.
+
+The associated article is:
+
 ```bibtex
-@article{dfwpe2025,
-  title={Spectral-Spatial Transformer Architectures for Peptide Recognition: Integrating Signal Processing Theory with Deep Transfer Learning},
+@article{you2026dfwpe,
+  title={Dynamic Fourier Wavelet Positional Encoding for Anticancer Peptide Prediction via Transfer Learning},
+  author={You, Guoping and Li, Zihao and Hu, Yudan and Li, Jingze},
   journal={iScience},
-  year={2025},
-  note={Under review}
+  year={2026},
+  note={Accepted in principle}
 }
 ```
 
